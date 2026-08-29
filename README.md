@@ -105,4 +105,4 @@ All 11 BIRD dev databases were annotated. Splits were built for seven of them; t
 
 ## Terms
 
-Derived from the BIRD benchmark (Li et al., NeurIPS 2023 Datasets and Benchmarks) and released under the same terms; the question ids, and nothing else from BIRD, are reproduced here. Citation details will be added once the paper is public.
+Derived from the BIRD benchmark (Li et al., NeurIPS 2023 Datasets and Benchmarks) and released under the same terms; the question ids, and nothing else from BIRD, are reproduced here.
