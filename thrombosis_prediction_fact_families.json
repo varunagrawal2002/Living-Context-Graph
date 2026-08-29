@@ -1,0 +1,2102 @@
+{
+  "database": "thrombosis_prediction",
+  "n_families": 142,
+  "families": {
+    "age": {
+      "teachers": [
+        1156,
+        1161,
+        1174,
+        1211,
+        1227,
+        1229,
+        1235,
+        1236,
+        1239,
+        1243,
+        1257
+      ],
+      "targets": [
+        1232,
+        1260
+      ],
+      "train_carriers": [
+        1156,
+        1161,
+        1174,
+        1211,
+        1227,
+        1229,
+        1235,
+        1236,
+        1239,
+        1243,
+        1257
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 11,
+      "n_targets": 2
+    },
+    "age_at_arrival": {
+      "teachers": [
+        1168
+      ],
+      "targets": [
+        1163
+      ],
+      "train_carriers": [
+        1168
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "age_at_examination": {
+      "teachers": [
+        1171,
+        1175,
+        1242
+      ],
+      "targets": [
+        1181
+      ],
+      "train_carriers": [
+        1171,
+        1175,
+        1242
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "albumin": {
+      "teachers": [
+        1159,
+        1195,
+        1199,
+        1216,
+        1290,
+        1291
+      ],
+      "targets": [
+        1217
+      ],
+      "train_carriers": [
+        1159,
+        1195,
+        1199,
+        1216,
+        1290,
+        1291
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 6,
+      "n_targets": 1
+    },
+    "albumin_normal": {
+      "teachers": [
+        1290,
+        1291
+      ],
+      "targets": [
+        1217
+      ],
+      "train_carriers": [
+        1290,
+        1291
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "albumin_not_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1216
+      ],
+      "carriers_never_named_as_teacher": [
+        1216
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "alkaliphophatase": {
+      "teachers": [
+        1286
+      ],
+      "targets": [
+        1287
+      ],
+      "train_carriers": [
+        1286
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "alkaliphophatase_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1286
+      ],
+      "carriers_never_named_as_teacher": [
+        1286
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "alkaliphophatase_normal": {
+      "teachers": [
+        1212,
+        1213
+      ],
+      "targets": [
+        1287
+      ],
+      "train_carriers": [
+        1212,
+        1213
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "alt_gpt": {
+      "teachers": [
+        1209,
+        1282
+      ],
+      "targets": [
+        1180
+      ],
+      "train_carriers": [
+        1209,
+        1282
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "alt_gpt_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1282
+      ],
+      "carriers_never_named_as_teacher": [
+        1282
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ana_pattern_contains_p": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1295
+      ],
+      "carriers_never_named_as_teacher": [
+        1295
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ana_pattern_exactly_p": {
+      "teachers": [
+        1262
+      ],
+      "targets": [
+        1298
+      ],
+      "train_carriers": [
+        1262
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "ana_pattern_s": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1189
+      ],
+      "carriers_never_named_as_teacher": [
+        1189
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_cardiolipin_all_isotypes": {
+      "teachers": [
+        1292
+      ],
+      "targets": [
+        1179
+      ],
+      "train_carriers": [
+        1292
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "anti_cardiolipin_iga": {
+      "teachers": [
+        1263
+      ],
+      "targets": [
+        1294
+      ],
+      "train_carriers": [
+        1263
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "anti_cardiolipin_igg": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1161
+      ],
+      "carriers_never_named_as_teacher": [
+        1161
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_cardiolipin_igm": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1189
+      ],
+      "carriers_never_named_as_teacher": [
+        1189
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_centromere": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1275
+      ],
+      "carriers_never_named_as_teacher": [
+        1275
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_centromere_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1275
+      ],
+      "carriers_never_named_as_teacher": [
+        1275
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_dna_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1276
+      ],
+      "carriers_never_named_as_teacher": [
+        1276
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_dna_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1277
+      ],
+      "carriers_never_named_as_teacher": [
+        1277
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_nucleus_antibody": {
+      "teachers": [
+        1293,
+        1296
+      ],
+      "targets": [
+        1176
+      ],
+      "train_carriers": [
+        1293,
+        1296
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "anti_ribonuclear_protein_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1266
+      ],
+      "carriers_never_named_as_teacher": [
+        1266
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_ribonuclear_protein_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1265
+      ],
+      "carriers_never_named_as_teacher": [
+        1265
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_scl70": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1269,
+        1270
+      ],
+      "carriers_never_named_as_teacher": [
+        1269,
+        1270
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_scl70_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1269,
+        1270
+      ],
+      "carriers_never_named_as_teacher": [
+        1269,
+        1270
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_sm_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1268
+      ],
+      "carriers_never_named_as_teacher": [
+        1268
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_sm_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1267
+      ],
+      "carriers_never_named_as_teacher": [
+        1267
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_ssa_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1272
+      ],
+      "carriers_never_named_as_teacher": [
+        1272
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_ssa_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1271
+      ],
+      "carriers_never_named_as_teacher": [
+        1271
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "anti_ssb_normal": {
+      "teachers": [
+        1274,
+        1275
+      ],
+      "targets": [
+        1273
+      ],
+      "train_carriers": [
+        1274,
+        1275
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "aptt_above_normal_45": {
+      "teachers": [
+        1246
+      ],
+      "targets": [
+        1245
+      ],
+      "train_carriers": [
+        1246
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "ast_got": {
+      "teachers": [
+        1280,
+        1281,
+        1283
+      ],
+      "targets": [
+        1279
+      ],
+      "train_carriers": [
+        1280,
+        1281,
+        1283
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "ast_got_above_normal": {
+      "teachers": [
+        1281
+      ],
+      "targets": [
+        1206,
+        1279
+      ],
+      "train_carriers": [
+        1281
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "ast_got_normal": {
+      "teachers": [
+        1280,
+        1283
+      ],
+      "targets": [
+        1207
+      ],
+      "train_carriers": [
+        1280,
+        1283
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "at_least_a_year_following_initial_visit": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1170
+      ],
+      "carriers_never_named_as_teacher": [
+        1170
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "blood_clots_aps": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1264
+      ],
+      "carriers_never_named_as_teacher": [
+        1264
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "blood_glucose": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1303,
+        1304
+      ],
+      "carriers_never_named_as_teacher": [
+        1303,
+        1304
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "blood_glucose_normal": {
+      "teachers": [
+        1304
+      ],
+      "targets": [
+        1233
+      ],
+      "train_carriers": [
+        1304
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "c_reactive_protein": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1256
+      ],
+      "carriers_never_named_as_teacher": [
+        1256
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "c_reactive_protein_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1256
+      ],
+      "carriers_never_named_as_teacher": [
+        1256
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "complement_3": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1262
+      ],
+      "carriers_never_named_as_teacher": [
+        1262
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "complement_3_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1262
+      ],
+      "carriers_never_named_as_teacher": [
+        1262
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "complement_4": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1264
+      ],
+      "carriers_never_named_as_teacher": [
+        1264
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "complement_4_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1264
+      ],
+      "carriers_never_named_as_teacher": [
+        1264
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "cpk_abnormal_below_250": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1301
+      ],
+      "carriers_never_named_as_teacher": [
+        1301
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "creatinine": {
+      "teachers": [
+        1223,
+        1257,
+        1293
+      ],
+      "targets": [
+        1222,
+        1294
+      ],
+      "train_carriers": [
+        1223,
+        1257,
+        1293
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 2
+    },
+    "creatinine_normal": {
+      "teachers": [
+        1293
+      ],
+      "targets": [
+        1294
+      ],
+      "train_carriers": [
+        1293
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "creatinine_out_of_normal": {
+      "teachers": [
+        1223,
+        1257
+      ],
+      "targets": [
+        1222
+      ],
+      "train_carriers": [
+        1223,
+        1257
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "creatinine_phosphokinase": {
+      "teachers": [
+        1231,
+        1301,
+        1302
+      ],
+      "targets": [
+        1230
+      ],
+      "train_carriers": [
+        1231,
+        1301,
+        1302
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "creatinine_phosphokinase_beyond_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1231
+      ],
+      "carriers_never_named_as_teacher": [
+        1231
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "creatinine_phosphokinase_normal": {
+      "teachers": [
+        1302
+      ],
+      "targets": [
+        1230
+      ],
+      "train_carriers": [
+        1302
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "crp_2plus": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1194
+      ],
+      "carriers_never_named_as_teacher": [
+        1194
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "data_not_recorded": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1256,
+        1277
+      ],
+      "carriers_never_named_as_teacher": [
+        1256,
+        1277
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "decrease_rate_over_dec": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1185
+      ],
+      "carriers_never_named_as_teacher": [
+        1185
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "diagnosis_examination_table": {
+      "teachers": [
+        1186,
+        1196,
+        1200,
+        1202,
+        1300
+      ],
+      "targets": [
+        1183
+      ],
+      "train_carriers": [
+        1186,
+        1196,
+        1200,
+        1202,
+        1300
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 5,
+      "n_targets": 1
+    },
+    "diagnosis_patient_table": {
+      "teachers": [
+        1157,
+        1173
+      ],
+      "targets": [
+        1166,
+        1183
+      ],
+      "train_carriers": [
+        1157,
+        1173
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 2
+    },
+    "earliest_by_first_date": {
+      "teachers": [
+        1272
+      ],
+      "targets": [
+        1178
+      ],
+      "train_carriers": [
+        1272
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "elevated_total_bilirubin": {
+      "teachers": [
+        1172,
+        1295
+      ],
+      "targets": [
+        1225
+      ],
+      "train_carriers": [
+        1172,
+        1295
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "exam_date_is_lab_date": {
+      "teachers": [
+        1269
+      ],
+      "targets": [
+        1245
+      ],
+      "train_carriers": [
+        1269
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "female": {
+      "teachers": [
+        1150,
+        1160,
+        1162,
+        1164,
+        1188,
+        1193,
+        1195,
+        1198,
+        1201,
+        1203,
+        1215,
+        1218,
+        1223,
+        1236,
+        1243,
+        1270,
+        1292
+      ],
+      "targets": [
+        1169
+      ],
+      "train_carriers": [
+        1150,
+        1160,
+        1162,
+        1164,
+        1188,
+        1193,
+        1195,
+        1198,
+        1201,
+        1203,
+        1215,
+        1218,
+        1223,
+        1236,
+        1243,
+        1270,
+        1292
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 17,
+      "n_targets": 1
+    },
+    "fibrinogen": {
+      "teachers": [
+        1247
+      ],
+      "targets": [
+        1248
+      ],
+      "train_carriers": [
+        1247
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "fibrinogen_abnormal": {
+      "teachers": [
+        1247
+      ],
+      "targets": [
+        1248
+      ],
+      "train_carriers": [
+        1247
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "first_visit_date": {
+      "teachers": [
+        1182,
+        1191,
+        1197,
+        1244,
+        1254,
+        1272,
+        1284,
+        1285
+      ],
+      "targets": [
+        1178,
+        1233
+      ],
+      "train_carriers": [
+        1182,
+        1191,
+        1197,
+        1244,
+        1254,
+        1272,
+        1284,
+        1285
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 8,
+      "n_targets": 2
+    },
+    "glu_above_normal_180": {
+      "teachers": [
+        1303
+      ],
+      "targets": [
+        1232
+      ],
+      "train_carriers": [
+        1303
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "gpt_above_normal_60": {
+      "teachers": [
+        1209
+      ],
+      "targets": [
+        1208
+      ],
+      "train_carriers": [
+        1209
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "has_symptoms": {
+      "teachers": [
+        1274
+      ],
+      "targets": [
+        1166,
+        1252,
+        1299
+      ],
+      "train_carriers": [
+        1274
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 3
+    },
+    "hematoclit": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1239,
+        1240,
+        1263
+      ],
+      "carriers_never_named_as_teacher": [
+        1239,
+        1240,
+        1263
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hematoclit_exceeded_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1239
+      ],
+      "carriers_never_named_as_teacher": [
+        1239
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hematoclit_lower_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1240
+      ],
+      "carriers_never_named_as_teacher": [
+        1240
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hematoclit_not_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1263
+      ],
+      "carriers_never_named_as_teacher": [
+        1263
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hemoglobin_highest": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1175
+      ],
+      "carriers_never_named_as_teacher": [
+        1175
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hemoglobin_low": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1237
+      ],
+      "carriers_never_named_as_teacher": [
+        1237
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hemoglobin_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1238
+      ],
+      "carriers_never_named_as_teacher": [
+        1238
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ig_a_normal": {
+      "teachers": [
+        1254
+      ],
+      "targets": [
+        1253
+      ],
+      "train_carriers": [
+        1254
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "ig_g_higher_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1251
+      ],
+      "carriers_never_named_as_teacher": [
+        1251
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ig_g_normal": {
+      "teachers": [
+        1278
+      ],
+      "targets": [
+        1252
+      ],
+      "train_carriers": [
+        1278
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "ig_m_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1255
+      ],
+      "carriers_never_named_as_teacher": [
+        1255
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "illness": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1173
+      ],
+      "carriers_never_named_as_teacher": [
+        1173
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "in_patient": {
+      "teachers": [
+        1149,
+        1152,
+        1161,
+        1188,
+        1265,
+        1278,
+        1286,
+        1305
+      ],
+      "targets": [
+        1151
+      ],
+      "train_carriers": [
+        1149,
+        1152,
+        1161,
+        1188,
+        1265,
+        1278,
+        1286,
+        1305
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 8,
+      "n_targets": 1
+    },
+    "lactate_dehydrogenase": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1284,
+        1285
+      ],
+      "carriers_never_named_as_teacher": [
+        1284,
+        1285
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "lactate_dehydrogenase_normal": {
+      "teachers": [
+        1284
+      ],
+      "targets": [
+        1210
+      ],
+      "train_carriers": [
+        1284
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "latest_lab_result": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1219
+      ],
+      "carriers_never_named_as_teacher": [
+        1219
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ldh_600_800_band": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1211
+      ],
+      "carriers_never_named_as_teacher": [
+        1211
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ldh_above_normal_500": {
+      "teachers": [
+        1285
+      ],
+      "targets": [
+        1155
+      ],
+      "train_carriers": [
+        1285
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "male": {
+      "teachers": [
+        1149,
+        1167,
+        1172,
+        1191,
+        1202,
+        1216,
+        1223,
+        1227,
+        1231,
+        1247,
+        1275,
+        1280,
+        1283,
+        1291
+      ],
+      "targets": [
+        1169,
+        1208,
+        1222,
+        1310
+      ],
+      "train_carriers": [
+        1149,
+        1167,
+        1172,
+        1191,
+        1202,
+        1216,
+        1223,
+        1227,
+        1231,
+        1247,
+        1275,
+        1280,
+        1283,
+        1291
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 14,
+      "n_targets": 4
+    },
+    "most_serious_thrombosis": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1164
+      ],
+      "carriers_never_named_as_teacher": [
+        1164
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "negative_coagulation": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1297
+      ],
+      "carriers_never_named_as_teacher": [
+        1297
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "no_symptoms": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1270
+      ],
+      "carriers_never_named_as_teacher": [
+        1270
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "no_thrombosis": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1246,
+        1261,
+        1267,
+        1301,
+        1304
+      ],
+      "carriers_never_named_as_teacher": [
+        1246,
+        1261,
+        1267,
+        1301,
+        1304
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "normal_proteinuria": {
+      "teachers": [
+        1190
+      ],
+      "targets": [
+        1250
+      ],
+      "train_carriers": [
+        1190
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "normal_total_bilirubin": {
+      "teachers": [
+        1296
+      ],
+      "targets": [
+        1192
+      ],
+      "train_carriers": [
+        1296
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "normal_total_cholesterol": {
+      "teachers": [
+        1177
+      ],
+      "targets": [
+        1232,
+        1298
+      ],
+      "train_carriers": [
+        1177
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "normal_triglyceride": {
+      "teachers": [
+        1300
+      ],
+      "targets": [
+        1299
+      ],
+      "train_carriers": [
+        1300
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "oldest_patient": {
+      "teachers": [
+        1168,
+        1238,
+        1303
+      ],
+      "targets": [
+        1226
+      ],
+      "train_carriers": [
+        1168,
+        1238,
+        1303
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "outpatient": {
+      "teachers": [
+        1149,
+        1152,
+        1162,
+        1202,
+        1237
+      ],
+      "targets": [
+        1192,
+        1230,
+        1287,
+        1307
+      ],
+      "train_carriers": [
+        1149,
+        1152,
+        1162,
+        1202,
+        1237
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 5,
+      "n_targets": 4
+    },
+    "platelet": {
+      "teachers": [
+        1241,
+        1242,
+        1309
+      ],
+      "targets": [
+        1308
+      ],
+      "train_carriers": [
+        1241,
+        1242,
+        1309
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "platelet_higher_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1241
+      ],
+      "carriers_never_named_as_teacher": [
+        1241
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "platelet_lower_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1241
+      ],
+      "carriers_never_named_as_teacher": [
+        1241
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "platelet_normal": {
+      "teachers": [
+        1242,
+        1309
+      ],
+      "targets": [
+        1308
+      ],
+      "train_carriers": [
+        1242,
+        1309
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "positive_coagulation_any": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1302
+      ],
+      "carriers_never_named_as_teacher": [
+        1302
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "positive_coagulation_kct": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1258
+      ],
+      "carriers_never_named_as_teacher": [
+        1258
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "positive_coagulation_rvvt": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1156
+      ],
+      "carriers_never_named_as_teacher": [
+        1156
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "protein_levels_outside_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1199
+      ],
+      "carriers_never_named_as_teacher": [
+        1199
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "proteinuria": {
+      "teachers": [
+        1190,
+        1249
+      ],
+      "targets": [
+        1250
+      ],
+      "train_carriers": [
+        1190,
+        1249
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "proteinuria_higher_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1249
+      ],
+      "carriers_never_named_as_teacher": [
+        1249
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "prothrombin_time": {
+      "teachers": [
+        1311
+      ],
+      "targets": [
+        1310
+      ],
+      "train_carriers": [
+        1311
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "prothrombin_time_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1243
+      ],
+      "carriers_never_named_as_teacher": [
+        1243
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "prothrombin_time_normal": {
+      "teachers": [
+        1244,
+        1311
+      ],
+      "targets": [
+        1310
+      ],
+      "train_carriers": [
+        1244,
+        1311
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "red_blood_cell": {
+      "teachers": [
+        1235,
+        1236
+      ],
+      "targets": [
+        1307
+      ],
+      "train_carriers": [
+        1235,
+        1236
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "red_blood_cell_abnormal": {
+      "teachers": [
+        1236
+      ],
+      "targets": [
+        1307
+      ],
+      "train_carriers": [
+        1236
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "red_blood_cell_lower": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1235
+      ],
+      "carriers_never_named_as_teacher": [
+        1235
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "rf_normal": {
+      "teachers": [
+        1261
+      ],
+      "targets": [
+        1260
+      ],
+      "train_carriers": [
+        1261
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "rheumatoid_factor": {
+      "teachers": [
+        1258
+      ],
+      "targets": [
+        1259
+      ],
+      "train_carriers": [
+        1258
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "rheumatoid_factor_normal": {
+      "teachers": [
+        1258
+      ],
+      "targets": [
+        1259
+      ],
+      "train_carriers": [
+        1258
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "severe_thrombosis_1_or_2": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1311
+      ],
+      "carriers_never_named_as_teacher": [
+        1311
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "severe_thrombosis_grade2": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1157
+      ],
+      "carriers_never_named_as_teacher": [
+        1157
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "sle_diagnosis_examination": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1200
+      ],
+      "carriers_never_named_as_teacher": [
+        1200
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "total_bilirubin": {
+      "teachers": [
+        1172,
+        1224,
+        1295,
+        1296
+      ],
+      "targets": [
+        1192
+      ],
+      "train_carriers": [
+        1172,
+        1224,
+        1295,
+        1296
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 1
+    },
+    "total_cholesterol": {
+      "teachers": [
+        1177,
+        1185,
+        1297
+      ],
+      "targets": [
+        1158,
+        1298
+      ],
+      "train_carriers": [
+        1177,
+        1185,
+        1297
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 2
+    },
+    "total_cholesterol_beyond_normal": {
+      "teachers": [
+        1227,
+        1297
+      ],
+      "targets": [
+        1158
+      ],
+      "train_carriers": [
+        1227,
+        1297
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "total_protein": {
+      "teachers": [
+        1160,
+        1288,
+        1291
+      ],
+      "targets": [
+        1289
+      ],
+      "train_carriers": [
+        1160,
+        1288,
+        1291
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "total_protein_below_normal": {
+      "teachers": [
+        1288
+      ],
+      "targets": [
+        1214
+      ],
+      "train_carriers": [
+        1288
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "total_protein_beyond_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1215
+      ],
+      "carriers_never_named_as_teacher": [
+        1215
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "total_protein_normal": {
+      "teachers": [
+        1291
+      ],
+      "targets": [
+        1289
+      ],
+      "train_carriers": [
+        1291
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "total_protein_not_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1160
+      ],
+      "carriers_never_named_as_teacher": [
+        1160
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "tp_deviation_from_8_5": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1215
+      ],
+      "carriers_never_named_as_teacher": [
+        1215
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "triglyceride": {
+      "teachers": [
+        1300
+      ],
+      "targets": [
+        1299
+      ],
+      "train_carriers": [
+        1300
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "triglyceride_beyond_normal": {
+      "teachers": [
+        1229
+      ],
+      "targets": [
+        1165
+      ],
+      "train_carriers": [
+        1229
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "triglyceride_greater_than_100_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1228
+      ],
+      "carriers_never_named_as_teacher": [
+        1228
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "underage": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1171
+      ],
+      "carriers_never_named_as_teacher": [
+        1171
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "urea_nitrogen_borderline": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1220
+      ],
+      "carriers_never_named_as_teacher": [
+        1220
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "urea_nitrogen_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1221
+      ],
+      "carriers_never_named_as_teacher": [
+        1221
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "uric_acid": {
+      "teachers": [
+        1190,
+        1292
+      ],
+      "targets": [
+        1181,
+        1205
+      ],
+      "train_carriers": [
+        1190,
+        1292
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 2
+    },
+    "uric_acid_above_normal_by_sex": {
+      "teachers": [
+        1218,
+        1292
+      ],
+      "targets": [
+        1205
+      ],
+      "train_carriers": [
+        1218,
+        1292
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "uric_acid_below_normal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1190
+      ],
+      "carriers_never_named_as_teacher": [
+        1190
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "uric_acid_below_normal_by_sex": {
+      "teachers": [
+        1219
+      ],
+      "targets": [
+        1169
+      ],
+      "train_carriers": [
+        1219
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "white_blood_cell_abnormal": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        1234
+      ],
+      "carriers_never_named_as_teacher": [
+        1234
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "white_blood_cell_normal": {
+      "teachers": [
+        1247,
+        1305
+      ],
+      "targets": [
+        1306
+      ],
+      "train_carriers": [
+        1247,
+        1305
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "white_blood_cells": {
+      "teachers": [
+        1234,
+        1247,
+        1305
+      ],
+      "targets": [
+        1306
+      ],
+      "train_carriers": [
+        1234,
+        1247,
+        1305
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "youngest_patient": {
+      "teachers": [
+        1266,
+        1268,
+        1281
+      ],
+      "targets": [
+        1166
+      ],
+      "train_carriers": [
+        1266,
+        1268,
+        1281
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    }
+  }
+}

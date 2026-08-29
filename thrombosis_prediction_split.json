@@ -1,0 +1,1498 @@
+{
+  "database": "thrombosis_prediction",
+  "counts": {
+    "train": 118,
+    "test": 45,
+    "train:teacher": 102,
+    "test:transfer_target": 45,
+    "train:independent_probe": 16
+  },
+  "train": [
+    1149,
+    1150,
+    1152,
+    1153,
+    1154,
+    1156,
+    1157,
+    1159,
+    1160,
+    1161,
+    1162,
+    1164,
+    1167,
+    1168,
+    1170,
+    1171,
+    1172,
+    1173,
+    1174,
+    1175,
+    1177,
+    1182,
+    1184,
+    1185,
+    1186,
+    1187,
+    1188,
+    1189,
+    1190,
+    1191,
+    1193,
+    1194,
+    1195,
+    1196,
+    1197,
+    1198,
+    1199,
+    1200,
+    1201,
+    1202,
+    1203,
+    1204,
+    1209,
+    1211,
+    1212,
+    1213,
+    1215,
+    1216,
+    1218,
+    1219,
+    1220,
+    1221,
+    1223,
+    1224,
+    1227,
+    1228,
+    1229,
+    1231,
+    1234,
+    1235,
+    1236,
+    1237,
+    1238,
+    1239,
+    1240,
+    1241,
+    1242,
+    1243,
+    1244,
+    1246,
+    1247,
+    1249,
+    1251,
+    1254,
+    1255,
+    1256,
+    1257,
+    1258,
+    1261,
+    1262,
+    1263,
+    1264,
+    1265,
+    1266,
+    1267,
+    1268,
+    1269,
+    1270,
+    1271,
+    1272,
+    1274,
+    1275,
+    1276,
+    1277,
+    1278,
+    1280,
+    1281,
+    1282,
+    1283,
+    1284,
+    1285,
+    1286,
+    1288,
+    1290,
+    1291,
+    1292,
+    1293,
+    1295,
+    1296,
+    1297,
+    1300,
+    1301,
+    1302,
+    1303,
+    1304,
+    1305,
+    1309,
+    1311
+  ],
+  "test": [
+    1151,
+    1155,
+    1158,
+    1163,
+    1165,
+    1166,
+    1169,
+    1176,
+    1178,
+    1179,
+    1180,
+    1181,
+    1183,
+    1192,
+    1205,
+    1206,
+    1207,
+    1208,
+    1210,
+    1214,
+    1217,
+    1222,
+    1225,
+    1226,
+    1230,
+    1232,
+    1233,
+    1245,
+    1248,
+    1250,
+    1252,
+    1253,
+    1259,
+    1260,
+    1273,
+    1279,
+    1287,
+    1289,
+    1294,
+    1298,
+    1299,
+    1306,
+    1307,
+    1308,
+    1310
+  ],
+  "questions": {
+    "1149": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "in_patient",
+        "male",
+        "outpatient"
+      ]
+    },
+    "1150": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female"
+      ]
+    },
+    "1151": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "in_patient"
+      ]
+    },
+    "1152": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "in_patient",
+        "outpatient"
+      ]
+    },
+    "1153": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "1154": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "1155": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ldh_above_normal_500"
+      ]
+    },
+    "1156": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "positive_coagulation_rvvt"
+      ]
+    },
+    "1157": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_patient_table",
+        "severe_thrombosis_grade2"
+      ]
+    },
+    "1158": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "total_cholesterol",
+        "total_cholesterol_beyond_normal"
+      ]
+    },
+    "1159": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "albumin"
+      ]
+    },
+    "1160": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female",
+        "total_protein",
+        "total_protein_not_normal"
+      ]
+    },
+    "1161": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "anti_cardiolipin_igg",
+        "in_patient"
+      ]
+    },
+    "1162": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female",
+        "outpatient"
+      ]
+    },
+    "1163": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "age_at_arrival"
+      ]
+    },
+    "1164": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female",
+        "most_serious_thrombosis"
+      ]
+    },
+    "1165": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "triglyceride_beyond_normal"
+      ]
+    },
+    "1166": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "diagnosis_patient_table",
+        "has_symptoms",
+        "youngest_patient"
+      ]
+    },
+    "1167": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "male"
+      ]
+    },
+    "1168": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age_at_arrival",
+        "oldest_patient"
+      ]
+    },
+    "1169": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "female",
+        "male",
+        "uric_acid_below_normal_by_sex"
+      ]
+    },
+    "1170": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "at_least_a_year_following_initial_visit"
+      ]
+    },
+    "1171": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age_at_examination",
+        "underage"
+      ]
+    },
+    "1172": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "elevated_total_bilirubin",
+        "male",
+        "total_bilirubin"
+      ]
+    },
+    "1173": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_patient_table",
+        "illness"
+      ]
+    },
+    "1174": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age"
+      ]
+    },
+    "1175": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age_at_examination",
+        "hemoglobin_highest"
+      ]
+    },
+    "1176": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "anti_nucleus_antibody"
+      ]
+    },
+    "1177": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "normal_total_cholesterol",
+        "total_cholesterol"
+      ]
+    },
+    "1178": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "earliest_by_first_date",
+        "first_visit_date"
+      ]
+    },
+    "1179": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "anti_cardiolipin_all_isotypes"
+      ]
+    },
+    "1180": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "alt_gpt"
+      ]
+    },
+    "1181": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "age_at_examination",
+        "uric_acid"
+      ]
+    },
+    "1182": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date"
+      ]
+    },
+    "1183": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "diagnosis_examination_table",
+        "diagnosis_patient_table"
+      ]
+    },
+    "1184": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "1185": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "decrease_rate_over_dec",
+        "total_cholesterol"
+      ]
+    },
+    "1186": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_examination_table"
+      ]
+    },
+    "1187": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "1188": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female",
+        "in_patient"
+      ]
+    },
+    "1189": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "ana_pattern_s",
+        "anti_cardiolipin_igm"
+      ]
+    },
+    "1190": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "normal_proteinuria",
+        "proteinuria",
+        "uric_acid",
+        "uric_acid_below_normal"
+      ]
+    },
+    "1191": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date",
+        "male"
+      ]
+    },
+    "1192": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "normal_total_bilirubin",
+        "outpatient",
+        "total_bilirubin"
+      ]
+    },
+    "1193": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female"
+      ]
+    },
+    "1194": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "crp_2plus"
+      ]
+    },
+    "1195": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "albumin",
+        "female"
+      ]
+    },
+    "1196": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_examination_table"
+      ]
+    },
+    "1197": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date"
+      ]
+    },
+    "1198": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female"
+      ]
+    },
+    "1199": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "albumin",
+        "protein_levels_outside_normal"
+      ]
+    },
+    "1200": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_examination_table",
+        "sle_diagnosis_examination"
+      ]
+    },
+    "1201": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female"
+      ]
+    },
+    "1202": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_examination_table",
+        "male",
+        "outpatient"
+      ]
+    },
+    "1203": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female"
+      ]
+    },
+    "1204": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "1205": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "uric_acid",
+        "uric_acid_above_normal_by_sex"
+      ]
+    },
+    "1206": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ast_got_above_normal"
+      ]
+    },
+    "1207": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ast_got_normal"
+      ]
+    },
+    "1208": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "gpt_above_normal_60",
+        "male"
+      ]
+    },
+    "1209": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "alt_gpt",
+        "gpt_above_normal_60"
+      ]
+    },
+    "1210": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "lactate_dehydrogenase_normal"
+      ]
+    },
+    "1211": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "ldh_600_800_band"
+      ]
+    },
+    "1212": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "alkaliphophatase_normal"
+      ]
+    },
+    "1213": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "alkaliphophatase_normal"
+      ]
+    },
+    "1214": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "total_protein_below_normal"
+      ]
+    },
+    "1215": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female",
+        "total_protein_beyond_normal",
+        "tp_deviation_from_8_5"
+      ]
+    },
+    "1216": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "albumin",
+        "albumin_not_normal",
+        "male"
+      ]
+    },
+    "1217": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "albumin",
+        "albumin_normal"
+      ]
+    },
+    "1218": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "female",
+        "uric_acid_above_normal_by_sex"
+      ]
+    },
+    "1219": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "latest_lab_result",
+        "uric_acid_below_normal_by_sex"
+      ]
+    },
+    "1220": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "urea_nitrogen_borderline"
+      ]
+    },
+    "1221": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "urea_nitrogen_normal"
+      ]
+    },
+    "1222": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "creatinine",
+        "creatinine_out_of_normal",
+        "male"
+      ]
+    },
+    "1223": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "creatinine",
+        "creatinine_out_of_normal",
+        "female",
+        "male"
+      ]
+    },
+    "1224": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "total_bilirubin"
+      ]
+    },
+    "1225": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "elevated_total_bilirubin"
+      ]
+    },
+    "1226": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "oldest_patient"
+      ]
+    },
+    "1227": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "male",
+        "total_cholesterol_beyond_normal"
+      ]
+    },
+    "1228": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "triglyceride_greater_than_100_normal"
+      ]
+    },
+    "1229": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "triglyceride_beyond_normal"
+      ]
+    },
+    "1230": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "creatinine_phosphokinase",
+        "creatinine_phosphokinase_normal",
+        "outpatient"
+      ]
+    },
+    "1231": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "creatinine_phosphokinase",
+        "creatinine_phosphokinase_beyond_normal",
+        "male"
+      ]
+    },
+    "1232": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "age",
+        "glu_above_normal_180",
+        "normal_total_cholesterol"
+      ]
+    },
+    "1233": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "blood_glucose_normal",
+        "first_visit_date"
+      ]
+    },
+    "1234": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "white_blood_cell_abnormal",
+        "white_blood_cells"
+      ]
+    },
+    "1235": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "red_blood_cell",
+        "red_blood_cell_lower"
+      ]
+    },
+    "1236": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "female",
+        "red_blood_cell",
+        "red_blood_cell_abnormal"
+      ]
+    },
+    "1237": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "hemoglobin_low",
+        "outpatient"
+      ]
+    },
+    "1238": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "hemoglobin_normal",
+        "oldest_patient"
+      ]
+    },
+    "1239": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "hematoclit",
+        "hematoclit_exceeded_normal"
+      ]
+    },
+    "1240": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "hematoclit",
+        "hematoclit_lower_normal"
+      ]
+    },
+    "1241": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "platelet",
+        "platelet_higher_normal",
+        "platelet_lower_normal"
+      ]
+    },
+    "1242": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age_at_examination",
+        "platelet",
+        "platelet_normal"
+      ]
+    },
+    "1243": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "female",
+        "prothrombin_time_abnormal"
+      ]
+    },
+    "1244": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date",
+        "prothrombin_time_normal"
+      ]
+    },
+    "1245": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "aptt_above_normal_45",
+        "exam_date_is_lab_date"
+      ]
+    },
+    "1246": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "aptt_above_normal_45",
+        "no_thrombosis"
+      ]
+    },
+    "1247": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "fibrinogen",
+        "fibrinogen_abnormal",
+        "male",
+        "white_blood_cell_normal",
+        "white_blood_cells"
+      ]
+    },
+    "1248": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "fibrinogen",
+        "fibrinogen_abnormal"
+      ]
+    },
+    "1249": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "proteinuria",
+        "proteinuria_higher_normal"
+      ]
+    },
+    "1250": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "normal_proteinuria",
+        "proteinuria"
+      ]
+    },
+    "1251": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "ig_g_higher_normal"
+      ]
+    },
+    "1252": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "has_symptoms",
+        "ig_g_normal"
+      ]
+    },
+    "1253": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ig_a_normal"
+      ]
+    },
+    "1254": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date",
+        "ig_a_normal"
+      ]
+    },
+    "1255": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "ig_m_abnormal"
+      ]
+    },
+    "1256": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "c_reactive_protein",
+        "c_reactive_protein_abnormal",
+        "data_not_recorded"
+      ]
+    },
+    "1257": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "age",
+        "creatinine",
+        "creatinine_out_of_normal"
+      ]
+    },
+    "1258": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "positive_coagulation_kct",
+        "rheumatoid_factor",
+        "rheumatoid_factor_normal"
+      ]
+    },
+    "1259": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "rheumatoid_factor",
+        "rheumatoid_factor_normal"
+      ]
+    },
+    "1260": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "age",
+        "rf_normal"
+      ]
+    },
+    "1261": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "no_thrombosis",
+        "rf_normal"
+      ]
+    },
+    "1262": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "ana_pattern_exactly_p",
+        "complement_3",
+        "complement_3_normal"
+      ]
+    },
+    "1263": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_cardiolipin_iga",
+        "hematoclit",
+        "hematoclit_not_normal"
+      ]
+    },
+    "1264": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "blood_clots_aps",
+        "complement_4",
+        "complement_4_normal"
+      ]
+    },
+    "1265": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_ribonuclear_protein_normal",
+        "in_patient"
+      ]
+    },
+    "1266": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_ribonuclear_protein_abnormal",
+        "youngest_patient"
+      ]
+    },
+    "1267": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_sm_normal",
+        "no_thrombosis"
+      ]
+    },
+    "1268": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_sm_abnormal",
+        "youngest_patient"
+      ]
+    },
+    "1269": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_scl70",
+        "anti_scl70_normal",
+        "exam_date_is_lab_date"
+      ]
+    },
+    "1270": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_scl70",
+        "anti_scl70_normal",
+        "female",
+        "no_symptoms"
+      ]
+    },
+    "1271": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "anti_ssa_normal"
+      ]
+    },
+    "1272": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_ssa_abnormal",
+        "earliest_by_first_date",
+        "first_visit_date"
+      ]
+    },
+    "1273": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "anti_ssb_normal"
+      ]
+    },
+    "1274": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_ssb_normal",
+        "has_symptoms"
+      ]
+    },
+    "1275": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_centromere",
+        "anti_centromere_normal",
+        "anti_ssb_normal",
+        "male"
+      ]
+    },
+    "1276": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "anti_dna_abnormal"
+      ]
+    },
+    "1277": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_dna_normal",
+        "data_not_recorded"
+      ]
+    },
+    "1278": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "ig_g_normal",
+        "in_patient"
+      ]
+    },
+    "1279": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ast_got",
+        "ast_got_above_normal"
+      ]
+    },
+    "1280": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "ast_got",
+        "ast_got_normal",
+        "male"
+      ]
+    },
+    "1281": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "ast_got",
+        "ast_got_above_normal",
+        "youngest_patient"
+      ]
+    },
+    "1282": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "alt_gpt",
+        "alt_gpt_normal"
+      ]
+    },
+    "1283": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "ast_got",
+        "ast_got_normal",
+        "male"
+      ]
+    },
+    "1284": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date",
+        "lactate_dehydrogenase",
+        "lactate_dehydrogenase_normal"
+      ]
+    },
+    "1285": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "first_visit_date",
+        "lactate_dehydrogenase",
+        "ldh_above_normal_500"
+      ]
+    },
+    "1286": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "alkaliphophatase",
+        "alkaliphophatase_abnormal",
+        "in_patient"
+      ]
+    },
+    "1287": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "alkaliphophatase",
+        "alkaliphophatase_normal",
+        "outpatient"
+      ]
+    },
+    "1288": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "total_protein",
+        "total_protein_below_normal"
+      ]
+    },
+    "1289": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "total_protein",
+        "total_protein_normal"
+      ]
+    },
+    "1290": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "albumin",
+        "albumin_normal"
+      ]
+    },
+    "1291": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "albumin",
+        "albumin_normal",
+        "male",
+        "total_protein",
+        "total_protein_normal"
+      ]
+    },
+    "1292": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_cardiolipin_all_isotypes",
+        "female",
+        "uric_acid",
+        "uric_acid_above_normal_by_sex"
+      ]
+    },
+    "1293": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_nucleus_antibody",
+        "creatinine",
+        "creatinine_normal"
+      ]
+    },
+    "1294": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "anti_cardiolipin_iga",
+        "creatinine",
+        "creatinine_normal"
+      ]
+    },
+    "1295": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "ana_pattern_contains_p",
+        "elevated_total_bilirubin",
+        "total_bilirubin"
+      ]
+    },
+    "1296": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "anti_nucleus_antibody",
+        "normal_total_bilirubin",
+        "total_bilirubin"
+      ]
+    },
+    "1297": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "negative_coagulation",
+        "total_cholesterol",
+        "total_cholesterol_beyond_normal"
+      ]
+    },
+    "1298": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ana_pattern_exactly_p",
+        "normal_total_cholesterol",
+        "total_cholesterol"
+      ]
+    },
+    "1299": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "has_symptoms",
+        "normal_triglyceride",
+        "triglyceride"
+      ]
+    },
+    "1300": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "diagnosis_examination_table",
+        "normal_triglyceride",
+        "triglyceride"
+      ]
+    },
+    "1301": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "cpk_abnormal_below_250",
+        "creatinine_phosphokinase",
+        "no_thrombosis"
+      ]
+    },
+    "1302": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "creatinine_phosphokinase",
+        "creatinine_phosphokinase_normal",
+        "positive_coagulation_any"
+      ]
+    },
+    "1303": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "blood_glucose",
+        "glu_above_normal_180",
+        "oldest_patient"
+      ]
+    },
+    "1304": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "blood_glucose",
+        "blood_glucose_normal",
+        "no_thrombosis"
+      ]
+    },
+    "1305": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "in_patient",
+        "white_blood_cell_normal",
+        "white_blood_cells"
+      ]
+    },
+    "1306": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "white_blood_cell_normal",
+        "white_blood_cells"
+      ]
+    },
+    "1307": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "outpatient",
+        "red_blood_cell",
+        "red_blood_cell_abnormal"
+      ]
+    },
+    "1308": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "platelet",
+        "platelet_normal"
+      ]
+    },
+    "1309": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "platelet",
+        "platelet_normal"
+      ]
+    },
+    "1310": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "male",
+        "prothrombin_time",
+        "prothrombin_time_normal"
+      ]
+    },
+    "1311": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "prothrombin_time",
+        "prothrombin_time_normal",
+        "severe_thrombosis_1_or_2"
+      ]
+    }
+  }
+}

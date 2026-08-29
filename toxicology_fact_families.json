@@ -1,0 +1,616 @@
+{
+  "database": "toxicology",
+  "n_families": 33,
+  "families": {
+    "atom_12": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        234
+      ],
+      "carriers_never_named_as_teacher": [
+        234
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "atom_19": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        239
+      ],
+      "carriers_never_named_as_teacher": [
+        239
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "atom_45": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        246
+      ],
+      "carriers_never_named_as_teacher": [
+        246
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "atoms_21_to_25": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        242
+      ],
+      "carriers_never_named_as_teacher": [
+        242
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "bond_not_double": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        311
+      ],
+      "carriers_never_named_as_teacher": [
+        311
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "bonded_atoms_from_bond_id": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        221
+      ],
+      "carriers_never_named_as_teacher": [
+        221
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "carcinogenic": {
+      "teachers": [
+        200,
+        204,
+        218,
+        227,
+        235,
+        242,
+        255,
+        261,
+        266,
+        281,
+        291,
+        293,
+        294,
+        295,
+        304,
+        315,
+        331,
+        339
+      ],
+      "targets": [
+        198,
+        219,
+        222,
+        237,
+        250,
+        251,
+        273,
+        298,
+        310,
+        317,
+        325,
+        329,
+        330
+      ],
+      "train_carriers": [
+        200,
+        204,
+        218,
+        227,
+        235,
+        242,
+        255,
+        261,
+        266,
+        281,
+        291,
+        293,
+        294,
+        295,
+        304,
+        315,
+        331,
+        339
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 18,
+      "n_targets": 13
+    },
+    "carcinogenic_label": {
+      "teachers": [
+        283,
+        288,
+        289,
+        299,
+        312,
+        323
+      ],
+      "targets": [
+        270,
+        280,
+        303
+      ],
+      "train_carriers": [
+        283,
+        288,
+        289,
+        299,
+        312,
+        323
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 6,
+      "n_targets": 3
+    },
+    "connected_atom_pair": {
+      "teachers": [
+        210,
+        216,
+        236,
+        252,
+        276
+      ],
+      "targets": [
+        217,
+        248,
+        305
+      ],
+      "train_carriers": [
+        210,
+        216,
+        236,
+        252,
+        276
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 5,
+      "n_targets": 3
+    },
+    "double_bond": {
+      "teachers": [
+        225,
+        226,
+        275,
+        294
+      ],
+      "targets": [
+        201,
+        207,
+        244,
+        250,
+        287,
+        303,
+        310,
+        326,
+        328,
+        335,
+        338
+      ],
+      "train_carriers": [
+        225,
+        226,
+        275,
+        294
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 11
+    },
+    "element_bromine": {
+      "teachers": [
+        235
+      ],
+      "targets": [
+        260
+      ],
+      "train_carriers": [
+        235
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "element_calcium": {
+      "teachers": [
+        283
+      ],
+      "targets": [
+        270
+      ],
+      "train_carriers": [
+        283
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "element_carbon": {
+      "teachers": [
+        256,
+        272,
+        297,
+        333
+      ],
+      "targets": [
+        201,
+        205,
+        271,
+        284,
+        292,
+        338
+      ],
+      "train_carriers": [
+        256,
+        272,
+        297,
+        333
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 6
+    },
+    "element_chlorine": {
+      "teachers": [
+        196,
+        209,
+        308
+      ],
+      "targets": [
+        263,
+        273,
+        317
+      ],
+      "train_carriers": [
+        196,
+        209,
+        308
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 3
+    },
+    "element_fluorine": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        218
+      ],
+      "carriers_never_named_as_teacher": [
+        218
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "element_hydrogen": {
+      "teachers": [
+        228,
+        256,
+        295
+      ],
+      "targets": [
+        208,
+        282,
+        298,
+        330
+      ],
+      "train_carriers": [
+        228,
+        256,
+        295
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 4
+    },
+    "element_iodine": {
+      "teachers": [
+        215,
+        245
+      ],
+      "targets": [
+        269
+      ],
+      "train_carriers": [
+        215,
+        245
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "element_lead": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        252
+      ],
+      "carriers_never_named_as_teacher": [
+        252
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "element_nitrogen": {
+      "teachers": [
+        243
+      ],
+      "targets": [
+        325
+      ],
+      "train_carriers": [
+        243
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "element_not_bromine": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        203
+      ],
+      "carriers_never_named_as_teacher": [
+        203
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "element_not_sulfur": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        311
+      ],
+      "carriers_never_named_as_teacher": [
+        311
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "element_not_tin": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        214
+      ],
+      "carriers_never_named_as_teacher": [
+        214
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "element_oxygen": {
+      "teachers": [
+        339
+      ],
+      "targets": [
+        197,
+        335
+      ],
+      "train_carriers": [
+        339
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "element_phosphorus": {
+      "teachers": [
+        243
+      ],
+      "targets": [
+        260
+      ],
+      "train_carriers": [
+        243
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "element_sodium": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        199
+      ],
+      "carriers_never_named_as_teacher": [
+        199
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "element_sulfur": {
+      "teachers": [
+        215
+      ],
+      "targets": [
+        257,
+        326
+      ],
+      "train_carriers": [
+        215
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "element_tin": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        258
+      ],
+      "carriers_never_named_as_teacher": [
+        258
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "first_100_molecules": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        204
+      ],
+      "carriers_never_named_as_teacher": [
+        204
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "first_atom_is_atom_id": {
+      "teachers": [
+        276
+      ],
+      "targets": [
+        296
+      ],
+      "train_carriers": [
+        276
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "fourth_atom": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        281
+      ],
+      "carriers_never_named_as_teacher": [
+        281
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "non_carcinogenic": {
+      "teachers": [
+        196,
+        199,
+        212,
+        232,
+        241,
+        262,
+        265,
+        272,
+        278,
+        297,
+        316,
+        327,
+        334,
+        336
+      ],
+      "targets": [
+        211,
+        222
+      ],
+      "train_carriers": [
+        196,
+        199,
+        212,
+        232,
+        241,
+        262,
+        265,
+        272,
+        278,
+        297,
+        316,
+        327,
+        334,
+        336
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 14,
+      "n_targets": 2
+    },
+    "single_bond": {
+      "teachers": [
+        210,
+        215,
+        232,
+        255,
+        262,
+        278,
+        314,
+        332
+      ],
+      "targets": [
+        197,
+        198,
+        259,
+        263,
+        305,
+        324
+      ],
+      "train_carriers": [
+        210,
+        215,
+        232,
+        255,
+        262,
+        278,
+        314,
+        332
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 8,
+      "n_targets": 6
+    },
+    "triple_bond": {
+      "teachers": [
+        200,
+        216,
+        238,
+        253,
+        272,
+        276,
+        306,
+        336
+      ],
+      "targets": [
+        202,
+        219,
+        248,
+        260,
+        280,
+        286,
+        330
+      ],
+      "train_carriers": [
+        200,
+        216,
+        238,
+        253,
+        272,
+        276,
+        306,
+        336
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 8,
+      "n_targets": 7
+    }
+  }
+}

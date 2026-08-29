@@ -1,0 +1,953 @@
+{
+  "database": "card_games",
+  "n_families": 60,
+  "families": {
+    "availability_comma_list": {
+      "teachers": [
+        458
+      ],
+      "targets": [
+        397
+      ],
+      "train_carriers": [
+        458
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "banned_status": {
+      "teachers": [
+        518,
+        522,
+        525,
+        530
+      ],
+      "targets": [
+        344,
+        383
+      ],
+      "train_carriers": [
+        518,
+        522,
+        525,
+        530
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 2
+    },
+    "base_set_size": {
+      "teachers": [
+        404,
+        414,
+        467,
+        474,
+        496,
+        509
+      ],
+      "targets": [
+        432
+      ],
+      "train_carriers": [
+        404,
+        414,
+        467,
+        474,
+        496,
+        509
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 6,
+      "n_targets": 1
+    },
+    "black_border": {
+      "teachers": [
+        435,
+        437,
+        524
+      ],
+      "targets": [
+        374
+      ],
+      "train_carriers": [
+        435,
+        437,
+        524
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "black_color": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        391
+      ],
+      "carriers_never_named_as_teacher": [
+        391
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "borderless_card": {
+      "teachers": [
+        370
+      ],
+      "targets": [
+        341,
+        368,
+        419
+      ],
+      "train_carriers": [
+        370
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 3
+    },
+    "brazilian_portuguese": {
+      "teachers": [
+        405
+      ],
+      "targets": [
+        507
+      ],
+      "train_carriers": [
+        405
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "card_artist": {
+      "teachers": [
+        367,
+        373,
+        395,
+        458,
+        466,
+        477,
+        494,
+        508,
+        510,
+        516,
+        520,
+        521,
+        524,
+        526,
+        527,
+        530
+      ],
+      "targets": [
+        347,
+        354,
+        393,
+        398,
+        418,
+        450
+      ],
+      "train_carriers": [
+        367,
+        373,
+        395,
+        458,
+        466,
+        477,
+        494,
+        508,
+        510,
+        516,
+        520,
+        521,
+        524,
+        526,
+        527,
+        530
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 16,
+      "n_targets": 6
+    },
+    "card_types": {
+      "teachers": [
+        456
+      ],
+      "targets": [
+        399,
+        407
+      ],
+      "train_carriers": [
+        456
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "cross_table_id_match": {
+      "teachers": [
+        519
+      ],
+      "targets": [
+        360,
+        387,
+        388
+      ],
+      "train_carriers": [
+        519
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 3
+    },
+    "duel_format": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        514
+      ],
+      "carriers_never_named_as_teacher": [
+        514
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "edhrec_rank": {
+      "teachers": [
+        522
+      ],
+      "targets": [
+        343,
+        419
+      ],
+      "train_carriers": [
+        522
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "face_converted_mana_cost": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        342
+      ],
+      "carriers_never_named_as_teacher": [
+        342
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "flavor_name": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        460
+      ],
+      "carriers_never_named_as_teacher": [
+        460
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "flavor_text": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        411
+      ],
+      "carriers_never_named_as_teacher": [
+        411
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "foreign_name": {
+      "teachers": [
+        484
+      ],
+      "targets": [
+        412,
+        444,
+        448
+      ],
+      "train_carriers": [
+        484
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 3
+    },
+    "foreign_ruling_text": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        483
+      ],
+      "carriers_never_named_as_teacher": [
+        483
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "frame_effects": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        511
+      ],
+      "carriers_never_named_as_teacher": [
+        511
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "frame_style": {
+      "teachers": [
+        461,
+        521,
+        530
+      ],
+      "targets": [
+        343
+      ],
+      "train_carriers": [
+        461,
+        521,
+        530
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 1
+    },
+    "future_frame_version": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        386
+      ],
+      "carriers_never_named_as_teacher": [
+        386
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "hand_size": {
+      "teachers": [
+        395
+      ],
+      "targets": [
+        451
+      ],
+      "train_carriers": [
+        395
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "has_content_warning": {
+      "teachers": [
+        396,
+        415,
+        494,
+        521
+      ],
+      "targets": [
+        347
+      ],
+      "train_carriers": [
+        396,
+        415,
+        494,
+        521
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 1
+    },
+    "has_text_box": {
+      "teachers": [
+        402,
+        452,
+        508
+      ],
+      "targets": [
+        361,
+        424
+      ],
+      "train_carriers": [
+        402,
+        452,
+        508
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 2
+    },
+    "infinite_power": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        356
+      ],
+      "carriers_never_named_as_teacher": [
+        356
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "is_foil_only": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        431
+      ],
+      "carriers_never_named_as_teacher": [
+        431
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "is_foreign_only": {
+      "teachers": [
+        431
+      ],
+      "targets": [
+        473
+      ],
+      "train_carriers": [
+        431
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "is_full_art": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        437
+      ],
+      "carriers_never_named_as_teacher": [
+        437
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "is_non_foil_only": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        506
+      ],
+      "carriers_never_named_as_teacher": [
+        506
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "is_online_only": {
+      "teachers": [
+        433
+      ],
+      "targets": [
+        401,
+        507
+      ],
+      "train_carriers": [
+        433
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "is_oversized": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        420
+      ],
+      "carriers_never_named_as_teacher": [
+        420
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "is_promo": {
+      "teachers": [
+        420,
+        455
+      ],
+      "targets": [
+        349
+      ],
+      "train_carriers": [
+        420,
+        455
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "is_reprint": {
+      "teachers": [
+        420
+      ],
+      "targets": [
+        369
+      ],
+      "train_carriers": [
+        420
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "is_starter": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        363
+      ],
+      "carriers_never_named_as_teacher": [
+        363
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "is_story_spotlight": {
+      "teachers": [
+        402
+      ],
+      "targets": [
+        371
+      ],
+      "train_carriers": [
+        402
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "legacy_format": {
+      "teachers": [
+        521
+      ],
+      "targets": [
+        384
+      ],
+      "train_carriers": [
+        521
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "legal_status": {
+      "teachers": [
+        415,
+        515,
+        517,
+        528
+      ],
+      "targets": [
+        346,
+        406
+      ],
+      "train_carriers": [
+        415,
+        515,
+        517,
+        528
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 2
+    },
+    "legality_status": {
+      "teachers": [
+        386,
+        517
+      ],
+      "targets": [
+        364
+      ],
+      "train_carriers": [
+        386,
+        517
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "mcm_market": {
+      "teachers": [
+        490,
+        491
+      ],
+      "targets": [
+        427
+      ],
+      "train_carriers": [
+        490,
+        491
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "multiverse_id": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        422
+      ],
+      "carriers_never_named_as_teacher": [
+        422
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "no_multiple_faces": {
+      "teachers": [
+        409,
+        455,
+        510
+      ],
+      "targets": [
+        345,
+        425
+      ],
+      "train_carriers": [
+        409,
+        455,
+        510
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 2
+    },
+    "not_available_in_foil": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        512
+      ],
+      "carriers_never_named_as_teacher": [
+        512
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "not_in_mtgo": {
+      "teachers": [
+        469
+      ],
+      "targets": [
+        426,
+        434
+      ],
+      "train_carriers": [
+        469
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "old_school_format": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        525
+      ],
+      "carriers_never_named_as_teacher": [
+        525
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "original_type": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        359
+      ],
+      "carriers_never_named_as_teacher": [
+        359
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "play_format": {
+      "teachers": [
+        515,
+        518,
+        520,
+        522
+      ],
+      "targets": [
+        345,
+        366
+      ],
+      "train_carriers": [
+        515,
+        518,
+        520,
+        522
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 2
+    },
+    "powerful_foils": {
+      "teachers": [
+        394,
+        487,
+        511
+      ],
+      "targets": [
+        340,
+        341,
+        378,
+        393,
+        423,
+        450
+      ],
+      "train_carriers": [
+        394,
+        487,
+        511
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 3,
+      "n_targets": 6
+    },
+    "print_rarity": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        413
+      ],
+      "carriers_never_named_as_teacher": [
+        413
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "printing_availability": {
+      "teachers": [
+        508
+      ],
+      "targets": [
+        418
+      ],
+      "train_carriers": [
+        508
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "promo_types": {
+      "teachers": [
+        421
+      ],
+      "targets": [
+        357
+      ],
+      "train_carriers": [
+        421
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "purchase_urls": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        457
+      ],
+      "carriers_never_named_as_teacher": [
+        457
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "restricted_status": {
+      "teachers": [
+        363,
+        525
+      ],
+      "targets": [
+        361
+      ],
+      "train_carriers": [
+        363,
+        525
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "ruling_date": {
+      "teachers": [],
+      "targets": [],
+      "train_carriers": [
+        485
+      ],
+      "carriers_never_named_as_teacher": [
+        485
+      ],
+      "n_teachers": 0,
+      "n_targets": 0
+    },
+    "ruling_text": {
+      "teachers": [
+        527
+      ],
+      "targets": [
+        362,
+        385,
+        408
+      ],
+      "train_carriers": [
+        527
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 3
+    },
+    "set_translation": {
+      "teachers": [
+        468,
+        498,
+        499,
+        500,
+        505
+      ],
+      "targets": [
+        462
+      ],
+      "train_carriers": [
+        468,
+        498,
+        499,
+        500,
+        505
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 5,
+      "n_targets": 1
+    },
+    "set_translations_row_id": {
+      "teachers": [
+        438
+      ],
+      "targets": [
+        428,
+        429
+      ],
+      "train_carriers": [
+        438
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 2
+    },
+    "set_type": {
+      "teachers": [
+        471,
+        492,
+        497,
+        503,
+        513
+      ],
+      "targets": [
+        417,
+        429,
+        443,
+        447
+      ],
+      "train_carriers": [
+        471,
+        492,
+        497,
+        503,
+        513
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 5,
+      "n_targets": 4
+    },
+    "total_set_size": {
+      "teachers": [
+        513
+      ],
+      "targets": [
+        353
+      ],
+      "train_carriers": [
+        513
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    },
+    "unconverted_mana_cost": {
+      "teachers": [
+        453,
+        514
+      ],
+      "targets": [
+        398
+      ],
+      "train_carriers": [
+        453,
+        514
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 2,
+      "n_targets": 1
+    },
+    "unknown_power": {
+      "teachers": [
+        421,
+        454,
+        479,
+        512
+      ],
+      "targets": [
+        346,
+        408,
+        416
+      ],
+      "train_carriers": [
+        421,
+        454,
+        479,
+        512
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 4,
+      "n_targets": 3
+    },
+    "white_border": {
+      "teachers": [
+        394
+      ],
+      "targets": [
+        383
+      ],
+      "train_carriers": [
+        394
+      ],
+      "carriers_never_named_as_teacher": [],
+      "n_teachers": 1,
+      "n_targets": 1
+    }
+  }
+}

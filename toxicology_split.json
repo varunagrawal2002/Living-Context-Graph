@@ -1,0 +1,1162 @@
+{
+  "database": "toxicology",
+  "counts": {
+    "train": 101,
+    "test": 44,
+    "train:independent_probe": 42,
+    "train:teacher": 59,
+    "test:transfer_target": 44
+  },
+  "train": [
+    195,
+    196,
+    199,
+    200,
+    203,
+    204,
+    206,
+    209,
+    210,
+    212,
+    213,
+    214,
+    215,
+    216,
+    218,
+    220,
+    221,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    245,
+    246,
+    247,
+    249,
+    252,
+    253,
+    254,
+    255,
+    256,
+    258,
+    261,
+    262,
+    264,
+    265,
+    266,
+    267,
+    268,
+    272,
+    274,
+    275,
+    276,
+    277,
+    278,
+    279,
+    281,
+    283,
+    285,
+    288,
+    289,
+    290,
+    291,
+    293,
+    294,
+    295,
+    297,
+    299,
+    300,
+    301,
+    302,
+    304,
+    306,
+    307,
+    308,
+    309,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    327,
+    331,
+    332,
+    333,
+    334,
+    336,
+    337,
+    339
+  ],
+  "test": [
+    197,
+    198,
+    201,
+    202,
+    205,
+    207,
+    208,
+    211,
+    217,
+    219,
+    222,
+    237,
+    244,
+    248,
+    250,
+    251,
+    257,
+    259,
+    260,
+    263,
+    269,
+    270,
+    271,
+    273,
+    280,
+    282,
+    284,
+    286,
+    287,
+    292,
+    296,
+    298,
+    303,
+    305,
+    310,
+    317,
+    324,
+    325,
+    326,
+    328,
+    329,
+    330,
+    335,
+    338
+  ],
+  "questions": {
+    "195": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "196": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_chlorine",
+        "non_carcinogenic"
+      ]
+    },
+    "197": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_oxygen",
+        "single_bond"
+      ]
+    },
+    "198": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "single_bond"
+      ]
+    },
+    "199": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_sodium",
+        "non_carcinogenic"
+      ]
+    },
+    "200": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "triple_bond"
+      ]
+    },
+    "201": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond",
+        "element_carbon"
+      ]
+    },
+    "202": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "triple_bond"
+      ]
+    },
+    "203": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "element_not_bromine"
+      ]
+    },
+    "204": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "first_100_molecules"
+      ]
+    },
+    "205": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_carbon"
+      ]
+    },
+    "206": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "207": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "208": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_hydrogen"
+      ]
+    },
+    "209": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_chlorine"
+      ]
+    },
+    "210": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "connected_atom_pair",
+        "single_bond"
+      ]
+    },
+    "211": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "212": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "213": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "214": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "element_not_tin"
+      ]
+    },
+    "215": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_iodine",
+        "element_sulfur",
+        "single_bond"
+      ]
+    },
+    "216": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "connected_atom_pair",
+        "triple_bond"
+      ]
+    },
+    "217": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "connected_atom_pair"
+      ]
+    },
+    "218": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "element_fluorine"
+      ]
+    },
+    "219": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "triple_bond"
+      ]
+    },
+    "220": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "221": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "bonded_atoms_from_bond_id"
+      ]
+    },
+    "222": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "non_carcinogenic"
+      ]
+    },
+    "223": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "224": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "225": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "226": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "227": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "228": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_hydrogen"
+      ]
+    },
+    "229": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "230": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "231": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "232": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic",
+        "single_bond"
+      ]
+    },
+    "233": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "234": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "atom_12"
+      ]
+    },
+    "235": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "element_bromine"
+      ]
+    },
+    "236": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "connected_atom_pair"
+      ]
+    },
+    "237": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "238": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "triple_bond"
+      ]
+    },
+    "239": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "atom_19"
+      ]
+    },
+    "240": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "241": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "242": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "atoms_21_to_25",
+        "carcinogenic"
+      ]
+    },
+    "243": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_nitrogen",
+        "element_phosphorus"
+      ]
+    },
+    "244": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "245": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_iodine"
+      ]
+    },
+    "246": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "atom_45"
+      ]
+    },
+    "247": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "248": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "connected_atom_pair",
+        "triple_bond"
+      ]
+    },
+    "249": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "250": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "double_bond"
+      ]
+    },
+    "251": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "252": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "connected_atom_pair",
+        "element_lead"
+      ]
+    },
+    "253": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "triple_bond"
+      ]
+    },
+    "254": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "255": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "single_bond"
+      ]
+    },
+    "256": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_carbon",
+        "element_hydrogen"
+      ]
+    },
+    "257": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_sulfur"
+      ]
+    },
+    "258": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "element_tin"
+      ]
+    },
+    "259": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "single_bond"
+      ]
+    },
+    "260": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_bromine",
+        "element_phosphorus",
+        "triple_bond"
+      ]
+    },
+    "261": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "262": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic",
+        "single_bond"
+      ]
+    },
+    "263": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_chlorine",
+        "single_bond"
+      ]
+    },
+    "264": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "265": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "266": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "267": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "268": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "269": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_iodine"
+      ]
+    },
+    "270": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic_label",
+        "element_calcium"
+      ]
+    },
+    "271": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_carbon"
+      ]
+    },
+    "272": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_carbon",
+        "non_carcinogenic",
+        "triple_bond"
+      ]
+    },
+    "273": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "element_chlorine"
+      ]
+    },
+    "274": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "275": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "276": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "connected_atom_pair",
+        "first_atom_is_atom_id",
+        "triple_bond"
+      ]
+    },
+    "277": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "278": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic",
+        "single_bond"
+      ]
+    },
+    "279": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "280": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic_label",
+        "triple_bond"
+      ]
+    },
+    "281": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "fourth_atom"
+      ]
+    },
+    "282": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_hydrogen"
+      ]
+    },
+    "283": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic_label",
+        "element_calcium"
+      ]
+    },
+    "284": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_carbon"
+      ]
+    },
+    "285": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "286": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "triple_bond"
+      ]
+    },
+    "287": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "288": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic_label"
+      ]
+    },
+    "289": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic_label"
+      ]
+    },
+    "290": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "291": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "292": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "element_carbon"
+      ]
+    },
+    "293": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "294": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "double_bond"
+      ]
+    },
+    "295": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "element_hydrogen"
+      ]
+    },
+    "296": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "first_atom_is_atom_id"
+      ]
+    },
+    "297": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_carbon",
+        "non_carcinogenic"
+      ]
+    },
+    "298": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "element_hydrogen"
+      ]
+    },
+    "299": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic_label"
+      ]
+    },
+    "300": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "301": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "302": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "303": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic_label",
+        "double_bond"
+      ]
+    },
+    "304": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "305": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "connected_atom_pair",
+        "single_bond"
+      ]
+    },
+    "306": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "triple_bond"
+      ]
+    },
+    "307": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "308": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_chlorine"
+      ]
+    },
+    "309": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "310": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "double_bond"
+      ]
+    },
+    "311": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "bond_not_double",
+        "element_not_sulfur"
+      ]
+    },
+    "312": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic_label"
+      ]
+    },
+    "313": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "314": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "single_bond"
+      ]
+    },
+    "315": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "316": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "317": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "element_chlorine"
+      ]
+    },
+    "318": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "319": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "320": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "321": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "322": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "323": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic_label"
+      ]
+    },
+    "324": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "single_bond"
+      ]
+    },
+    "325": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "element_nitrogen"
+      ]
+    },
+    "326": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond",
+        "element_sulfur"
+      ]
+    },
+    "327": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "328": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond"
+      ]
+    },
+    "329": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "330": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "carcinogenic",
+        "element_hydrogen",
+        "triple_bond"
+      ]
+    },
+    "331": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic"
+      ]
+    },
+    "332": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "single_bond"
+      ]
+    },
+    "333": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "element_carbon"
+      ]
+    },
+    "334": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic"
+      ]
+    },
+    "335": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond",
+        "element_oxygen"
+      ]
+    },
+    "336": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "non_carcinogenic",
+        "triple_bond"
+      ]
+    },
+    "337": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "338": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "double_bond",
+        "element_carbon"
+      ]
+    },
+    "339": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "carcinogenic",
+        "element_oxygen"
+      ]
+    }
+  }
+}

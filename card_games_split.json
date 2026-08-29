@@ -1,0 +1,1491 @@
+{
+  "database": "card_games",
+  "counts": {
+    "train": 134,
+    "test": 57,
+    "test:transfer_target": 57,
+    "train:independent_probe": 64,
+    "train:teacher": 70
+  },
+  "train": [
+    342,
+    348,
+    350,
+    351,
+    352,
+    355,
+    356,
+    358,
+    359,
+    363,
+    365,
+    367,
+    370,
+    372,
+    373,
+    375,
+    376,
+    377,
+    379,
+    380,
+    381,
+    382,
+    386,
+    389,
+    390,
+    391,
+    392,
+    394,
+    395,
+    396,
+    400,
+    402,
+    403,
+    404,
+    405,
+    409,
+    410,
+    411,
+    413,
+    414,
+    415,
+    420,
+    421,
+    422,
+    430,
+    431,
+    433,
+    435,
+    436,
+    437,
+    438,
+    439,
+    440,
+    441,
+    442,
+    445,
+    446,
+    449,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    459,
+    460,
+    461,
+    463,
+    464,
+    465,
+    466,
+    467,
+    468,
+    469,
+    470,
+    471,
+    472,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    483,
+    484,
+    485,
+    486,
+    487,
+    488,
+    489,
+    490,
+    491,
+    492,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    502,
+    503,
+    504,
+    505,
+    506,
+    508,
+    509,
+    510,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    520,
+    521,
+    522,
+    523,
+    524,
+    525,
+    526,
+    527,
+    528,
+    529,
+    530
+  ],
+  "test": [
+    340,
+    341,
+    343,
+    344,
+    345,
+    346,
+    347,
+    349,
+    353,
+    354,
+    357,
+    360,
+    361,
+    362,
+    364,
+    366,
+    368,
+    369,
+    371,
+    374,
+    378,
+    383,
+    384,
+    385,
+    387,
+    388,
+    393,
+    397,
+    398,
+    399,
+    401,
+    406,
+    407,
+    408,
+    412,
+    416,
+    417,
+    418,
+    419,
+    423,
+    424,
+    425,
+    426,
+    427,
+    428,
+    429,
+    432,
+    434,
+    443,
+    444,
+    447,
+    448,
+    450,
+    451,
+    462,
+    473,
+    507
+  ],
+  "questions": {
+    "340": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "powerful_foils"
+      ]
+    },
+    "341": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "borderless_card",
+        "powerful_foils"
+      ]
+    },
+    "342": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "face_converted_mana_cost"
+      ]
+    },
+    "343": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "edhrec_rank",
+        "frame_style"
+      ]
+    },
+    "344": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "banned_status"
+      ]
+    },
+    "345": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "no_multiple_faces",
+        "play_format"
+      ]
+    },
+    "346": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "legal_status",
+        "unknown_power"
+      ]
+    },
+    "347": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_artist",
+        "has_content_warning"
+      ]
+    },
+    "348": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "349": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "is_promo"
+      ]
+    },
+    "350": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "351": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "352": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "353": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "total_set_size"
+      ]
+    },
+    "354": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "355": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "356": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "infinite_power"
+      ]
+    },
+    "357": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "promo_types"
+      ]
+    },
+    "358": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "359": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "original_type"
+      ]
+    },
+    "360": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "cross_table_id_match"
+      ]
+    },
+    "361": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "has_text_box",
+        "restricted_status"
+      ]
+    },
+    "362": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ruling_text"
+      ]
+    },
+    "363": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "is_starter",
+        "restricted_status"
+      ]
+    },
+    "364": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "legality_status"
+      ]
+    },
+    "365": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "366": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "play_format"
+      ]
+    },
+    "367": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "368": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "borderless_card"
+      ]
+    },
+    "369": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "is_reprint"
+      ]
+    },
+    "370": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "borderless_card"
+      ]
+    },
+    "371": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "is_story_spotlight"
+      ]
+    },
+    "372": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "373": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "374": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "black_border"
+      ]
+    },
+    "375": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "376": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "377": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "378": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "powerful_foils"
+      ]
+    },
+    "379": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "380": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "381": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "382": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "383": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "banned_status",
+        "white_border"
+      ]
+    },
+    "384": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "legacy_format"
+      ]
+    },
+    "385": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ruling_text"
+      ]
+    },
+    "386": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "future_frame_version",
+        "legality_status"
+      ]
+    },
+    "387": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "cross_table_id_match"
+      ]
+    },
+    "388": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "cross_table_id_match"
+      ]
+    },
+    "389": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "390": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "391": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "black_color"
+      ]
+    },
+    "392": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "393": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_artist",
+        "powerful_foils"
+      ]
+    },
+    "394": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "powerful_foils",
+        "white_border"
+      ]
+    },
+    "395": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "hand_size"
+      ]
+    },
+    "396": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "has_content_warning"
+      ]
+    },
+    "397": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "availability_comma_list"
+      ]
+    },
+    "398": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_artist",
+        "unconverted_mana_cost"
+      ]
+    },
+    "399": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_types"
+      ]
+    },
+    "400": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "401": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "is_online_only"
+      ]
+    },
+    "402": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "has_text_box",
+        "is_story_spotlight"
+      ]
+    },
+    "403": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "404": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "405": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "brazilian_portuguese"
+      ]
+    },
+    "406": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "legal_status"
+      ]
+    },
+    "407": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_types"
+      ]
+    },
+    "408": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "ruling_text",
+        "unknown_power"
+      ]
+    },
+    "409": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "no_multiple_faces"
+      ]
+    },
+    "410": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "411": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "flavor_text"
+      ]
+    },
+    "412": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "foreign_name"
+      ]
+    },
+    "413": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "print_rarity"
+      ]
+    },
+    "414": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "415": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "has_content_warning",
+        "legal_status"
+      ]
+    },
+    "416": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "unknown_power"
+      ]
+    },
+    "417": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "418": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_artist",
+        "printing_availability"
+      ]
+    },
+    "419": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "borderless_card",
+        "edhrec_rank"
+      ]
+    },
+    "420": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "is_oversized",
+        "is_promo",
+        "is_reprint"
+      ]
+    },
+    "421": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "promo_types",
+        "unknown_power"
+      ]
+    },
+    "422": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "multiverse_id"
+      ]
+    },
+    "423": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "powerful_foils"
+      ]
+    },
+    "424": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "has_text_box"
+      ]
+    },
+    "425": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "no_multiple_faces"
+      ]
+    },
+    "426": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "not_in_mtgo"
+      ]
+    },
+    "427": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "mcm_market"
+      ]
+    },
+    "428": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "set_translations_row_id"
+      ]
+    },
+    "429": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "set_translations_row_id",
+        "set_type"
+      ]
+    },
+    "430": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "431": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "is_foil_only",
+        "is_foreign_only"
+      ]
+    },
+    "432": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "433": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "is_online_only"
+      ]
+    },
+    "434": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "not_in_mtgo"
+      ]
+    },
+    "435": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "black_border"
+      ]
+    },
+    "436": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "437": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "black_border",
+        "is_full_art"
+      ]
+    },
+    "438": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_translations_row_id"
+      ]
+    },
+    "439": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "440": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "441": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "442": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "443": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "444": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "foreign_name"
+      ]
+    },
+    "445": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "446": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "447": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "448": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "foreign_name"
+      ]
+    },
+    "449": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "450": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "card_artist",
+        "powerful_foils"
+      ]
+    },
+    "451": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "hand_size"
+      ]
+    },
+    "452": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "has_text_box"
+      ]
+    },
+    "453": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "unconverted_mana_cost"
+      ]
+    },
+    "454": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "unknown_power"
+      ]
+    },
+    "455": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "is_promo",
+        "no_multiple_faces"
+      ]
+    },
+    "456": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_types"
+      ]
+    },
+    "457": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "purchase_urls"
+      ]
+    },
+    "458": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "availability_comma_list",
+        "card_artist"
+      ]
+    },
+    "459": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "460": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "flavor_name"
+      ]
+    },
+    "461": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "frame_style"
+      ]
+    },
+    "462": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "set_translation"
+      ]
+    },
+    "463": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "464": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "465": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "466": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "467": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "468": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_translation"
+      ]
+    },
+    "469": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "not_in_mtgo"
+      ]
+    },
+    "470": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "471": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "472": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "473": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "is_foreign_only"
+      ]
+    },
+    "474": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "475": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "476": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "477": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "478": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "479": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "unknown_power"
+      ]
+    },
+    "480": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "481": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "482": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "483": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "foreign_ruling_text"
+      ]
+    },
+    "484": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "foreign_name"
+      ]
+    },
+    "485": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "ruling_date"
+      ]
+    },
+    "486": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "487": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "powerful_foils"
+      ]
+    },
+    "488": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "489": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "490": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "mcm_market"
+      ]
+    },
+    "491": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "mcm_market"
+      ]
+    },
+    "492": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "493": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "494": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "has_content_warning"
+      ]
+    },
+    "495": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "496": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "497": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "498": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_translation"
+      ]
+    },
+    "499": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_translation"
+      ]
+    },
+    "500": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_translation"
+      ]
+    },
+    "501": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "502": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "503": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_type"
+      ]
+    },
+    "504": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "505": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_translation"
+      ]
+    },
+    "506": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": [
+        "is_non_foil_only"
+      ]
+    },
+    "507": {
+      "side": "test",
+      "role": "transfer_target",
+      "facts": [
+        "brazilian_portuguese",
+        "is_online_only"
+      ]
+    },
+    "508": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "has_text_box",
+        "printing_availability"
+      ]
+    },
+    "509": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "base_set_size"
+      ]
+    },
+    "510": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "no_multiple_faces"
+      ]
+    },
+    "511": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "frame_effects",
+        "powerful_foils"
+      ]
+    },
+    "512": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "not_available_in_foil",
+        "unknown_power"
+      ]
+    },
+    "513": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "set_type",
+        "total_set_size"
+      ]
+    },
+    "514": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "duel_format",
+        "unconverted_mana_cost"
+      ]
+    },
+    "515": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "legal_status",
+        "play_format"
+      ]
+    },
+    "516": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "517": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "legal_status",
+        "legality_status"
+      ]
+    },
+    "518": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "banned_status",
+        "play_format"
+      ]
+    },
+    "519": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "cross_table_id_match"
+      ]
+    },
+    "520": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "play_format"
+      ]
+    },
+    "521": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "frame_style",
+        "has_content_warning",
+        "legacy_format"
+      ]
+    },
+    "522": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "banned_status",
+        "edhrec_rank",
+        "play_format"
+      ]
+    },
+    "523": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "524": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "black_border",
+        "card_artist"
+      ]
+    },
+    "525": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "banned_status",
+        "old_school_format",
+        "restricted_status"
+      ]
+    },
+    "526": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist"
+      ]
+    },
+    "527": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "card_artist",
+        "ruling_text"
+      ]
+    },
+    "528": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "legal_status"
+      ]
+    },
+    "529": {
+      "side": "train",
+      "role": "independent_probe",
+      "facts": []
+    },
+    "530": {
+      "side": "train",
+      "role": "teacher",
+      "facts": [
+        "banned_status",
+        "card_artist",
+        "frame_style"
+      ]
+    }
+  }
+}
