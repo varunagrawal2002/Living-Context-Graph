@@ -8,7 +8,6 @@ The pipeline itself is not part of this release. What is here is the derived art
 
 | file | contents |
 |---|---|
-| `summary.json` | per-database totals: split sizes, role counts, family counts, families without a teacher or target, and the coverage check |
 | `<db>_fact_families.json` | one entry per fact family: which questions teach it (train), which need it (held-out), which train questions merely carry it |
 | `<db>_split.json` | the split itself: train and held-out question ids, and per-question side, role and facts |
 
