@@ -1,6 +1,6 @@
 # Transfer-aware splits and fact-family annotations for BIRD
 
-Companion data release for the paper *Living Context Graphs: Self-Learning, Accurate Construction of an Enterprise Knowledge Base* (under review). It contains the per-question fact annotations, the fact-family tables, and the train/held-out splits for three databases of the BIRD development set: `card_games`, `toxicology` and `thrombosis_prediction`.
+Companion data release for the paper *Living Context Graphs: Continual Semantic Learning for Enterprise Data Reasoning* (under review). It contains the per-question fact annotations, the fact-family tables, and the train/held-out splits for three databases of the BIRD development set: `card_games`, `toxicology` and `thrombosis_prediction`.
 
 The pipeline itself is not part of this release. What is here is the derived artifact the paper introduces: a split in which every held-out question is a *transfer target*, so that a system can only score on it by learning a fact from a different training question and carrying it across phrasing.
 
@@ -84,7 +84,7 @@ assert all(v["facts"] for v in Q.values() if v["side"] == "test")   # no fact-fr
 
 ## Selection
 
-All 11 BIRD dev databases were annotated. Splits were built for seven of them; the four left unsplit have the fewest shared families at the lowest coverage (4-12 families, 5-35% of questions), a judgment at the margin, since european_football_2 (12 families, 35%) is comparable to formula_1 (13, 33%), which was split and then screened out. The three used in the paper are the only ones that also have at least 100 training questions, at least 40 held-out questions and a live teacher population (at least half of train teaching some held-out fact). The paper's Table 9 reports the screening of all 11 databases; only the three selected are released here.
+All 11 BIRD dev databases were annotated. Splits were built for seven of them; the four left unsplit have the fewest shared families at the lowest coverage (4-12 families, 5-35% of questions), a judgment at the margin, since european_football_2 (12 families, 35%) is comparable to formula_1 (13, 33%), which was split and then screened out. The three used in the paper are the only ones that also have at least 100 training questions, at least 40 held-out questions and a live teacher population (at least half of train teaching some held-out fact). The paper's Table 11 reports the screening of all 11 databases; only the three selected are released here.
 
 | database | Q | families | shared | % Q in shared fact | train / h.o. | teachers | live families | outcome |
 |---|---|---|---|---|---|---|---|---|
